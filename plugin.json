@@ -1,0 +1,18 @@
+{
+  "name": "graf",
+  "displayName": "GRAF",
+  "version": "1.0.0",
+  "description": "Read-only OAuth 2.1 MCP integration for GRAF meeting summaries, speaker-attributed transcripts, and cross-meeting search in English and Russian.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "GRAF",
+    "url": "https://rec.2brain.pro"
+  },
+  "homepage": "https://rec.2brain.pro/help/mcp",
+  "repository": "https://github.com/yshishenya/graf-antigravity-plugin",
+  "suggestedPrompts": [
+    "Summarize my latest GRAF meeting with key decisions and action items",
+    "Search my GRAF meetings for deadline commitments with speaker quotes and timestamps",
+    "Покажи итоги и задачи моей последней встречи в GRAF"
+  ]
+}
